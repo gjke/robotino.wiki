@@ -1,5 +1,5 @@
 On the example of the function block "OpenCVRedObject" it is shown how to start using the openCV library and build the function block so that it can be used in Robotino View.
-## Prerequisites ## 
+## Prerequisites
 * MS Visual Studio 2010
 * OpenCV ([download](http://opencv.org/downloads.html))
 * CMake ([download](http://www.cmake.org/download/))
