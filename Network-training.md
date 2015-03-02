@@ -22,4 +22,4 @@ Examples of network configuration files can be found [here](https://github.com/g
 
 ## Applying
 The file with the network configurations created in the previous steps can now be used to control the robot.
-The function block responsible for this is **nn.unit**. The Robotino View program which should be used is **nn.rvw2**. At the moment of writing it is unfortunately not possible to set the path to the configuration file over the function block gui(should be fixed at some point). So this path has to be set in the source code of the function block nn.
+The function block responsible for this is **nn.unit**. The Robotino View program which should be used is **nno.rvw2**. At the moment of writing it is unfortunately not possible to set the path to the configuration file over the function block gui(should be fixed at some point). So this path has to be set in the source code of the function block nn.
