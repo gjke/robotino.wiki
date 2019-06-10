@@ -3,7 +3,7 @@ On the example of the function block "OpenCVRedObject" it is shown how to start 
 * MS Visual Studio 2010
 * OpenCV ([download](http://opencv.org/downloads.html))
 * CMake ([download](http://www.cmake.org/download/))
-* Robotino View API ([download](http://doc.openrobotino.org/download/RobotinoView/robview2_api_current.php))
+* Robotino View API ([download](https://wiki.openrobotino.org/index.php?title=API2#Download_and_install))
 
 ## Let's go
 1. Download as a [zip file](https://github.com/gjke/robotino/archive/master.zip) the whole repository or pull the folder "opencvredobject.unit" to your local repository
